@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luxe-sales-inventory-control-tower"
+version = "1.0.0"
+description = "Commercial operations analysis for sell-in, inventory, allocation and promotional spend"
+requires-python = ">=3.11"
+authors = [{ name = "Soyeon Im" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+luxe-control-tower = "luxe_control_tower.analysis:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

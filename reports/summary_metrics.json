@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-08-13",
+  "fy_outlook": 7339896,
+  "fy_budget": 7079946,
+  "variance_to_budget": 0.03671638173511482,
+  "latest_wape": 0.0496850944716585,
+  "latest_bias": 0.007497750674797561,
+  "naive_wape": 0.058649071945083106,
+  "forecast_value_add": 0.008963977473424603,
+  "service_fill_rate": 0.676923076923077,
+  "revenue_at_risk": 50293.44,
+  "constrained_skus": 6,
+  "pricing_exceptions": 7,
+  "overdue_orders": 9,
+  "promotion_budget": 255600,
+  "promotion_forecast": 250300,
+  "promotion_roi": 0.31374350779065124,
+  "promotion_exceptions": 3,
+  "model_checks_passed": 11,
+  "scenarios": {
+    "downside": 6828392.9472,
+    "base": 7339896,
+    "upside": 7469103.8024
+  },
+  "gp_outlook": 5062924
+}

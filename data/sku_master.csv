@@ -1,0 +1,13 @@
+sku,brand,product,category,list_price,unit_cost,lead_time_weeks,safety_stock_weeks,case_pack,base_monthly_units,dc_soh,open_po,reserved,risk_hint
+ELN-FRG-050,Maison Élan,Élan Eau de Parfum 50ml,Fragrance,168,58,9,3,12,118,310,0,380,High
+ELN-FRG-100,Maison Élan,Élan Eau de Parfum 100ml,Fragrance,228,81,9,3,12,76,720,180,165,Medium
+ELN-BDY-200,Maison Élan,Élan Scented Body Lotion,Body,82,26,7,2,18,54,980,0,105,Low
+LUM-SKN-030,Atelier Lumière,Radiance Serum 30ml,Skincare,154,47,8,3,12,132,640,0,430,High
+LUM-SKN-050,Atelier Lumière,Renewal Cream 50ml,Skincare,176,55,8,3,12,94,930,240,210,Medium
+LUM-EYE-015,Atelier Lumière,Illuminating Eye Care,Skincare,138,43,8,2,12,66,650,0,115,Medium
+NOI-LIP-001,Couture Noire,Signature Satin Lip,Makeup,68,18,6,2,24,146,1120,0,510,Medium
+NOI-MSC-001,Couture Noire,Volume Noir Mascara,Makeup,74,20,6,2,24,128,520,0,455,High
+NOI-FDN-030,Couture Noire,Second Skin Foundation,Makeup,92,28,7,3,18,88,980,216,255,Medium
+ROS-CRM-050,Studio Rose,Rose Barrier Cream 50ml,Skincare,126,39,7,3,12,112,790,144,275,Medium
+ROS-MST-100,Studio Rose,Hydra Mist 100ml,Skincare,78,22,5,2,24,102,1040,0,195,Low
+ROS-CLN-150,Studio Rose,Gentle Cleanser 150ml,Skincare,64,17,5,2,24,136,620,192,340,Medium
