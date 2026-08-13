@@ -252,7 +252,3 @@ python -m unittest discover -s tests -v
 - [Project design](docs/project_design.md)
 - [Methodology](docs/methodology.md)
 - [Data dictionary](docs/data_dictionary.md)
-
-## Author
-
-Soyeon Im — sales operations, SAP order management, commercial reporting, luxury retail and data analysis.
